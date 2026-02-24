@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #outer {
+
+            height: 400px;
+            width: 400px;
+            background-color: red;
+            margin: 100px auto;
+
+        }
+
+        .row {
+            height: 200px;
+            width: 400px;
+            /* background-color: green; */
+        }
+
+        .col {
+            height: 180px;
+            width: 180px;
+            background-color: white;
+            float: left;
+            margin: 10px;
+            border: 10px groove black;
+            box-sizing: border-box;
+        }
+
+        .col1 {
+            height: 80px;
+            width: 160px;
+            background-color: white;
+            float: left;
+
+        }
+
+        .col2 {
+            height: 80px;
+            width: 160px;
+            background-color: white;
+            float: left;
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="outer">
+        <div class="row">
+            <div class="col">
+                <div class="col1"></div>
+                <div class="col2"></div>
+            </div>
+            <div class="col">
+                <div class="col1"></div>
+                <div class="col2"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="col1"></div>
+                <div class="col2"></div>
+            </div>
+            <div class="col">
+                <div class="col1"></div>
+                <div class="col2"></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

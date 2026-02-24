@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <title>JavaScript valid invalid input</title>
+</head>
+
+<body>
+
+    <p id="msg"></p>
+    <input type="number" id="t1">
+
+    <button onclick="demo()" id="btn">check</button>
+
+    <script>
+        function demo() {
+            var x = document.getElementById("t1");
+
+            var msg = document.getElementById("msg");
+            var btn = document.getElementById("btn");
+
+            // alert(x.value.length);
+            var len = x.value.length;
+            if (len == 6) {
+                msg.innerHTML = "<b><u>Valid pincode</u></b>";
+                msg.style.color = "white";
+                msg.style.backgroundColor = "lightgreen";
+                msg.style.border = "2px solid green";
+                msg.style.borderRadius = "5px";
+                btn.style.backgroundColor = "green";
+                btn.style.borderRadius = "5px";
+            }
+            else {
+                msg.innerHTML = "<b><u>Invalid pincode</u></b>";
+                msg.style.color = "white";
+                msg.style.backgroundColor = "red";
+                msg.style.border = "2px solid red";
+                msg.style.borderRadius = "5px";
+                btn.style.backgroundColor = "red";
+                btn.style.borderRadius = "5px";
+            }
+
+
+
+        }
+    </script>
+</body>
+
+</html>

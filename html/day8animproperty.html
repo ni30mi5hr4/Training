@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div {
+
+            height: 50px;
+            width: 100px;
+            text-align: center;
+            line-height: 50px;
+            color: white;
+            font-weight: bold;
+            animation-name: xyz;
+            animation-duration: 10s;
+
+            animation-iteration-count: infinite;
+
+        }
+
+        #a {
+            background-color: red;
+            animation-timing-function: ease;
+        }
+
+        #b {
+            background-color: green;
+            animation-timing-function: ease-in;
+
+        }
+
+        #c {
+            background-color: blue;
+            animation-timing-function: ease-out;
+        }
+
+        #d {
+            background-color: yellow;
+            animation-timing-function: ease-in-out;
+
+        }
+
+        #e {
+            background-color: orange;
+            animation-timing-function: linear;
+        }
+
+        #f {
+            background-color: purple;
+            animation-timing-function: steps(20);
+
+        }
+
+        @keyframes xyz {
+            0% {
+                width: 100px;
+            }
+
+            100% {
+                width: 1200px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div id="a">ease</div>
+    <div id="b">ease-in</div>
+    <div id="c">ease-out</div>
+    <div id="d">ease-in-out</div>
+    <div id="e">linear</div>
+    <div id="f">step</div>
+
+
+</body>
+
+</html>

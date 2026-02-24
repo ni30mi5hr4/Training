@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="x">Hello World</h1>
+    <h1 id="y">Hello JavaScriptaaaa</h1>
+    <button onclick="setText()">Set Text</button>
+    <button onclick="getText()">Get Text</button>
+    <script>
+        var obj = document.getElementById("y").innerText;
+        function setText() {
+            document.getElementById("x").innerText = "Hello JavaScript";
+        }
+        function getText() {
+            alert(obj);
+
+        }
+    </script>
+</body>
+
+</html>

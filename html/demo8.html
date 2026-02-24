@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<head>
+    <title>multiple fileupload</title>
+</head>
+<body>
+    <h1>Multiple File Upload Example attributes with min max</h1>
+    <hr/>
+    <form method="post" action="/upload" enctype="multipart/form-data">
+        Select files to upload: <br/>
+        <input type="file" name="files" multiple> <br/><br/>
+        <input type="submit" value="Upload Files">
+        <input type="reset" value="ResetItem">
+        <input type="number" name="quantity" id="quantity" placeholder="Enter quantity" min="1" max="10" required>
+    </form>
+
+</html>

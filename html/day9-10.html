@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage</title>
+
+    <style>
+      .text-color1 {
+        color: red;
+      }
+
+      .bg-color1 {
+        background-color: rgb(163, 6, 207);
+      }
+
+      .text-color2 {
+        color: rgb(0, 255, 0);
+      }
+
+      .bg-color2 {
+        background-color: rgb(104, 217, 193);
+      }
+
+      #outer {
+        min-height: 1000px;
+        width: 1200px;
+        border: 1px solid rgb(222, 246, 9);
+        margin: 0px auto;
+      }
+
+      #header {
+        height: 80px;
+        width: 1200px;
+
+        padding: 0px 100px;
+        background-color: rgb(34, 119, 194);
+        box-sizing: border-box;
+      }
+
+      .a {
+        height: 80px;
+        width: 325px;
+        float: left;
+        font-size: 33px;
+        line-height: 80px;
+        text-align: center;
+      }
+
+      .b {
+        height: 80px;
+        width: 225px;
+        float: left;
+        padding-top: 19px;
+        box-sizing: border-box;
+      }
+
+      #menu {
+        height: 45px;
+        width: 1200px;
+
+        border: 1px solid transparent;
+        padding-left: 200px;
+        box-sizing: border-box;
+      }
+
+      #menu ul {
+        list-style: none;
+      }
+
+      #menu ul li {
+        height: 40px;
+        width: 100px;
+        color: aqua;
+        font-weight: bold;
+        float: left;
+        text-align: center;
+        line-height: 40px;
+        transform: translateY(-13px);
+        border-radius: 4px;
+        transition: all 0.5s;
+      }
+
+      #menu ul li:hover {
+        background-color: rgb(255, 0, 0);
+
+        transition: all 0.5s;
+      }
+
+      #slider {
+        height: 450px;
+        width: 1200px;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4)),
+          url("https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg");
+        background-size: cover;
+        background-attachment: fixed;
+        padding: 0px 100px;
+        box-sizing: border-box;
+        animation-name: slider;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+      }
+
+      #slider:hover {
+        animation-play-state: paused;
+      }
+
+      #s1 {
+        height: 450px;
+        width: 600px;
+        float: left;
+        color: white;
+        font-size: 18px;
+        padding-top: 100px;
+        box-sizing: border-box;
+      }
+
+      #s2 {
+        height: 300px;
+        width: 400px;
+        float: left;
+        color: white;
+        background: rgba(0, 0, 0, 0.4);
+        margin: 75px 0px;
+        padding: 25px;
+        box-sizing: border-box;
+        backdrop-filter: blur(2px);
+        border-radius: 10px;
+      }
+
+      .t {
+        width: 100%;
+        height: 45px;
+        margin-bottom: 15px;
+        border: none;
+        padding-left: 15px;
+        box-sizing: border-box;
+        background: transparent !important;
+        border-bottom: 4px solid white;
+      }
+
+      ::placeholder {
+        color: white;
+      }
+
+      .btn {
+        height: 45px;
+        width: 100%;
+        background: turquoise;
+        border: none;
+        color: white;
+      }
+
+      .btn1 {
+        background: burlywood;
+
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      @keyframes slider {
+        0% {
+          background:
+            linear-gradient(rgba(0, 0, 0, 0.4)),
+            url("https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg");
+          background-size: cover;
+          background-attachment: fixed;
+        }
+
+        50% {
+          background:
+            linear-gradient(rgba(48, 205, 9, 0.4)),
+            url("https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg");
+          background-size: cover;
+          background-attachment: fixed;
+        }
+
+        100% {
+          background:
+            linear-gradient(rgba(120, 8, 8, 0.4)),
+            url("https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg");
+          background-size: cover;
+          background-attachment: fixed;
+        }
+      }
+
+      #services {
+        /* height: 250px; */
+        height: 180px;
+        width: 1200px;
+        /* background-color: rgb(194, 34, 34); */
+        padding: 0px 100px;
+        box-sizing: border-box;
+      }
+
+      .s {
+        height: 230px;
+        width: 230px;
+        float: left;
+        background: yellow;
+        box-shadow: 0px 0px 20px black;
+        margin: 10px;
+        transform: translateY(-70px);
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: justify;
+      }
+      /* .s:hover {
+        transform: translateY(70px);
+        transition: all 1s;
+      } */
+
+      #aboutus {
+        min-height: 500px;
+        width: 1200px;
+        background: rgba(0, 0, 0, 0.4);
+        font-size: 20px;
+        padding: 30px 100px;
+        box-sizing: border-box;
+        text-align: justify;
+      }
+
+      #gallery {
+        min-height: 500px;
+        width: 1200px;
+        background: sandybrown;
+        padding: 30px 100px;
+        box-sizing: border-box;
+      }
+
+      .row {
+        height: 200px;
+        width: 1000px;
+        /* background: plum; */
+      }
+
+      .col {
+        height: 180px;
+        width: 230px;
+        float: left;
+        margin: 10px;
+        background: purple;
+        border-radius: 5px;
+        padding: 5px;
+        box-sizing: border-box;
+      }
+
+      .col:hover {
+        transform: scale(1.1);
+        transition: all 0.4s;
+        filter: grayscale(100%);
+        /* filter new property to grayscale image or element to black and white content */
+      }
+
+      .col img {
+        width: 100%;
+        height: 100%;
+        border-radius: 5px;
+      }
+
+      #contactus {
+        height: 500px;
+        width: 1200px;
+        background: rgba(235, 5, 5, 0.4);
+      }
+
+      #c {
+        height: 50px;
+        width: 1200px;
+        /* background: rgba(0, 0, 0, 0.4); */
+        text-align: center;
+        font-size: 30px;
+      }
+
+      #c1 {
+        height: 450px;
+        width: 600px;
+        float: left;
+        /* background: rgba(19, 2, 176, 0.4); */
+        padding-top: 100px;
+        padding-left: 150px;
+        box-sizing: border-box;
+      }
+
+      #c2 {
+        height: 450px;
+        width: 600px;
+        float: left;
+        /* background: rgba(248, 14, 14, 0.4); */
+        padding: 200px 100px;
+        box-sizing: border-box;
+        font-size: larger;
+      }
+      #ufooter {
+        min-height: 400px;
+        width: 1200px;
+        background: rgba(0, 0, 0, 0.8);
+        border-bottom: 2px solid rgb(212, 118, 23);
+      }
+
+      .uf1 {
+        float: left;
+        height: 390px;
+        width: 290px;
+        margin: 5px;
+        box-sizing: border-box;
+        background-color: rgb(22, 120, 205);
+      }
+
+      #bfooter {
+        height: 50px;
+        width: 1200px;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.8);
+        color: white;
+        line-height: 50px;
+      }
+
+      .x {
+        float: left;
+        height: 50px;
+        width: 600px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="outer">
+      <div id="header">
+        <div class="a">
+          <b class="text-color1">Nitish Mishra</b>
+        </div>
+        <div class="b">
+          <b>Contact </b> <br />
+          +91 8888888888
+        </div>
+        <div class="b">
+          <b>Email</b><br />
+          8K4b0@example.com
+        </div>
+        <div class="b">
+          <b>Address</b><br />
+          Lucknow
+        </div>
+      </div>
+
+      <!-- Start Menu -->
+      <div id="menu" class="bg-color2">
+        <ul>
+          <a href="#"><li>Home</li></a>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <!-- End Menu -->
+
+      <!-- Start Slider -->
+      <div id="slider">
+        <div id="s1">
+          <p style="font-size: 30px">
+            <b class="text-color1">WELCOME TO MY WEBSITE</b>
+          </p>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Incidunt
+            fuga exercitationem dolor natus, esse commodi repudiandae, modi
+            quaerat tempore quam perferendis quidem iure facilis iusto facere,
+            culpa maxime explicabo minus!
+          </p>
+          <a href="#" class="btn1">Register Now</a>
+        </div>
+        <div id="s2">
+          <div style="font-size: 35px; text-align: center">
+            <b class="text-color1">Login Here</b>
+          </div>
+          <input type="email" required placeholder="Email" class="t" /> <br />
+          <input type="password" required placeholder="Password" class="t" />
+          <br />
+          <input type="submit" value="Login" class="btn" />
+        </div>
+      </div>
+      <!-- End Slider -->
+
+      <div id="services">
+        <div class="s">
+          <b>Services1</b><br />
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Distinctio
+          ab aliquid quia inventore libero esse consequatur quam sint autem
+          quidem expedita omnis, nesciunt quasi ex non consectetur sed officiis
+          nulla!
+        </div>
+        <div class="s">
+          <b>Services1</b><br />
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Distinctio
+          ab aliquid quia inventore libero esse consequatur quam sint autem
+          quidem expedita omnis, nesciunt quasi ex non consectetur sed officiis
+          nulla!
+        </div>
+        <div class="s">
+          <b>Services1</b><br />
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Distinctio
+          ab aliquid quia inventore libero esse consequatur quam sint autem
+          quidem expedita omnis, nesciunt quasi ex non consectetur sed officiis
+          nulla!
+        </div>
+        <div class="s">
+          <b>Services1</b><br />
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Distinctio
+          ab aliquid quia inventore libero esse consequatur quam sint autem
+          quidem expedita omnis, nesciunt quasi ex non consectetur sed officiis
+          nulla!
+        </div>
+      </div>
+      <div id="aboutus">
+        <div style="text-align: center; font-size: 30px">
+          <br />
+          About <b class="text-color1">Us</b>
+        </div>
+        <br />
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestias
+        assumenda nam sed a ipsa doloremque quidem, ea earum. Doloremque dolores
+        earum repudiandae alias magnam quas optio animi officia cumque culpa.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, officia
+        odit vitae fugit dolor minus vero soluta praesentium veritatis culpa
+        dolores suscipit dolore aperiam. Beatae aliquid est sit optio nulla.
+      </div>
+      <div id="gallery">
+        <div style="text-align: center; font-size: 30px">
+          <br />
+          Image <b class="text-color1">Gallery</b>
+        </div>
+        <div class="row">
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+          <div class="col">
+            <img
+              src="https://canto.com/cdn/2019/07/19194417/insert-image-html.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+      <div id="contactus">
+        <div id="c">
+          <br />
+          Contact <b class="text-color1">US</b>
+        </div>
+        <div id="c1">
+          <form action="">
+            <input type="text" placeholder="Name" class="t" /> <br />
+            <input type="email" placeholder="Email" class="t" /> <br />
+            <input type="tel" placeholder="Mobile" class="t" />
+            <input type="password" placeholder="Password" class="t" /> <br />
+            <input type="submit" value="Submit" class="btn" />
+          </form>
+        </div>
+        <div id="c2">
+          <b>Name:</b> Nitish Mishra <br />
+          <b>Email:</b> 8K4b0@example.com <br />
+          <b>Address:</b> Lucknow <br />
+          <b>Mobile:</b> 8888888888
+        </div>
+      </div>
+      <div id="ufooter">
+        <div class="uf1"></div>
+        <div class="uf1"></div>
+        <div class="uf1"></div>
+        <div class="uf1"></div>
+      </div>
+      <div id="bfooter">
+        <div class="x">Designed By: Nitish Mishra</div>
+        <div class="x">Copyright &copy; 2026 All Rights Reserved</div>
+      </div>
+    </div>
+  </body>
+</html>

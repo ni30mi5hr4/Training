@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>innertext, innerhtml, outerhtml</title>
+</head>
+
+<body>
+    <div id="dv">
+        <p>This is paragraph</p>
+
+        Sample Text
+
+        <h1>This is h1 tag</h1>
+
+    </div>
+    <button onclick="demo1()">Click Me1</button>
+    <button onclick="demo2()">Click Me2</button>
+    <button onclick="demo3()">Click Me3</button>
+
+    <script>
+        function demo1() {
+            var dv = document.getElementById("dv");
+            alert(dv.innerText);
+        }
+        function demo2() {
+            var dv = document.getElementById("dv");
+            alert(dv.innerHTML);
+        }
+        function demo3() {
+            var dv = document.getElementById("dv");
+            alert(dv.outerHTML);
+        }
+    </script>
+</body>
+
+</html>

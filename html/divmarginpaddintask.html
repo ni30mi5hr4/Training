@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+
+    <style>
+        #box {
+
+
+            height: 500px;
+            width: 500px;
+            background: aqua;
+        }
+
+        .row {
+            height: 250px;
+            width: 500px;
+            background: plum;
+        }
+
+        .a {
+            height: 150px;
+            width: 150px;
+            background: red;
+            float: left;
+            border: 5px solid rgb(148, 26, 26);
+            margin: 50px;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+
+        .a:hover {
+            background: green;
+            transition: all 2s;
+            box-shadow: inset 0px 0px 10px 5px green;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box">
+        <div class="row">
+            <div class="a"></div>
+            <div class="a"></div>
+
+
+        </div>
+        <div class="row">
+            <div class="a"></div>
+            <div class="a"></div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>day8taskk anim pic change</title>
+
+    <style>
+        #outer {
+
+            height: 500px;
+            width: 1200px;
+            border: 20px solid black;
+            margin: 80px auto;
+            border-radius: 10px;
+            font-size: 200px;
+
+            text-align: center;
+            line-height: 500px;
+            color: white;
+
+            animation-name: abc;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+
+        }
+
+
+        #outer:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes abc {
+            0% {
+                background-url: url("pic1.jpg");
+                background-size: cover;
+                color: greenyellow;
+            }
+
+            25% {
+                background-url: url("pic2.jpg");
+                background-size: cover;
+                color: plum;
+            }
+
+            50% {
+                background-url: url("pic3.jpg");
+                background-size: cover;
+                color: red
+            }
+
+            75% {
+                background-url: url("pic4.jpg");
+                background-size: cover;
+                color: yellow;
+            }
+
+            100% {
+                background-url: url("pic5.jpg");
+                background-size: cover;
+                color: blue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+
+        Animation
+    </div>
+</body>
+
+</html>

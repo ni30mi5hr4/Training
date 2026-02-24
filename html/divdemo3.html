@@ -1,0 +1,88 @@
+<html>
+  <head>
+    <title>demo div</title>
+    <style>
+      #outer {
+        width: 600px;
+        height: 500px;
+        background-color: red;
+      }
+
+      #a {
+        width: 100px;
+        height: 500px;
+        background-color: green;
+        float: left;
+      }
+
+      #b {
+        width: 500px;
+        height: 500px;
+        background-color: blue;
+        float: left;
+      }
+      #b1 {
+        width: 500px;
+        height: 400px;
+        background-color: yellow;
+      }
+      #b2 {
+        width: 500px;
+        height: 100px;
+        background-color: black;
+      }
+
+      #x {
+        width: 100px;
+        height: 400px;
+        background-color: red;
+        float: left;
+      }
+      #y {
+        width: 200px;
+        height: 400px;
+        background-color: green;
+        float: left;
+      }
+      #z {
+        width: 200px;
+        height: 400px;
+        background-color: blue;
+        float: left;
+      }
+
+      #y1,
+      z2 {
+        width: 200px;
+        height: 200px;
+        background-color: yellow;
+      }
+      #y2,
+      z1 {
+        width: 200px;
+        height: 200px;
+        background-color: brown;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="outer">
+      <div id="a"></div>
+      <div id="b">
+        <div id="b1">
+          <div id="x"></div>
+          <div id="y">
+            <div id="y1"></div>
+            <div id="y2"></div>
+          </div>
+          <div id="z">
+            <div id="z1"></div>
+            <div id="z2"></div>
+          </div>
+        </div>
+        <div id="b2"></div>
+      </div>
+    </div>
+  </body>
+</html>

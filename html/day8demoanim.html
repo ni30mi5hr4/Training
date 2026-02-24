@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+<style>
+    div {
+        height: 50px;
+        width: 100px;
+        text-align: center;
+        line-height: 50px;
+        font-size: 20px;
+        border-radius: 5px;
+        background-color: navy;
+        color: skyblue;
+        position: absolute;
+        animation-name: xyz;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate-reverse;
+
+    }
+
+    @keyframes xyz {
+        from {
+            left: 0%;
+            top: 100px;
+        }
+
+        to {
+            left: 90%;
+            top: 100px;
+            transform: rotate(360deg);
+            color: red;
+            background-color: yellow;
+        }
+    }
+</style>
+
+<body>
+    <div>
+        Nitish
+    </div>
+</body>
+
+</html>

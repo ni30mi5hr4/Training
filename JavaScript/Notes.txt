@@ -1,0 +1,119 @@
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<day 2>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+====================================================================================================================
+to change css property of an element
+
+document.getElementById("demo").style.property = "value";
+
+<div id="demo">Hello World</div>
+<script>
+    document.getElementById("demo").style.color = "red";
+    document.getElementById("demo").style.backgroundColor = "yellow";
+    document.getElementById("demo").style.fontSize = "20px";
+    document.getElementById("demo").style.fontFamily = "Arial";
+    document.getElementById("demo").style.fontStyle = "italic";
+    document.getElementById("demo").style.fontWeight = "bold";
+    document.getElementById("demo").style.textDecoration = "underline";
+    document.getElementById("demo").style.textAlign = "center";
+    document.getElementById("demo").style.textTransform = "uppercase";
+    document.getElementById("demo").style.textShadow = "2px 2px 2px red";
+    document.getElementById("demo").style.letterSpacing = "2px";
+    document.getElementById("demo").style.wordSpacing = "2px";
+    document.getElementById("demo").style.lineHeight = "2px";
+    document.getElementById("demo").style.textIndent = "2px";
+    document.getElementById("demo").style.textOverflow = "ellipsis";
+    document.getElementById("demo").style.whiteSpace = "nowrap";
+    document.getElementById("demo").style.wordWrap = "break-word";
+    document.getElementById("demo").style.wordBreak = "break-all";
+    document.getElementById("demo").style.wordBreak = "break-all";
+</script>
+====================================================================================================================
+
+value property is used to get or set the value of an element, or of form control tags(input,textarea,select,button)
+
+syntax: element.value = "value";
+
+<input type="text" id="demo">
+<script>
+document.getElementById("demo").value = "Hello JavaScript";
+</script>
+
+====================================================================================================================
+
+
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<day 3>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+====================================================================================================================
+innertext property is used to get or set the text content of an element, or of  non form control 
+tags(div,p,span,h1,h2,h3,h4,h5,h6,li,td,th,b,i,u,s,strong,em,mark,small,cite,q,dfn,abbr,time,code,pre,samp,
+kbd,var,del,ins,sub,sup,a,label,legend,option,textarea,select,button,input)
+
+
+syntax: element.innerText = "text content";
+
+<div id="demo">Hello World</div>
+<script>
+    document.getElementById("demo").innerText = "Hello JavaScript";
+</script>
+
+or
+
+
+to get the text content of an element
+
+
+<div id="demo">Hello World</div>
+<script>
+var x=document.getElementById("demo").innerText;
+alert(x);
+</script>
+
+to set the text content of an element
+
+object.innerText = "text content";
+
+<p id="demo">Hello World</p>
+<script>
+document.getElementById("demo").innerText = "Hello JavaScript";
+</script>
+
+
+............................................................
+
+querySelector() method is used to select the first matches element on the basis of css querySelector
+0.it is defined in the document object
+1.it is used to select the first matches element on the basis of css querySelector
+2.it returns the first element that matches the specified CSS selector(s) or group of selectors.
+
+syntax: document.querySelector("selector");
+
+example: document.querySelector("#id");
+document.querySelector(".class");
+document.querySelector("tagName");
+
+example
+
+<div>Text1</div>
+<div>Text3</div>
+<div id="dv">Text4</div>
+<div class="a">Text5</div>
+<div class="a">Text6</div>
+
+
+document.querySelector("div").innerText;//Text1
+document.querySelector("#dv").innerText;//Text4
+document.querySelector(".a").innerText;//Text5
+
+.............................................................
+
+<img src="image.jpg" title="This is logo image"/>
+
+document.querySelector("img").src="image.jpg";
+document.querySelector("img").title="This is logo image";
+
+
+.............................................................
+
+
+====================================================================================================================

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Animation</title>
+
+    <style>
+        div {
+
+            height: 400px;
+            width: 400px;
+            background-color: red;
+            margin: 100px auto;
+            text-align: center;
+            line-height: 400px;
+            font-size: 80px;
+            color: purple;
+            border: 10px solid black;
+            border-radius: 10px;
+            animation-name: abc;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+
+
+        }
+
+
+        div:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes abc {
+            from {
+                background: plum;
+                color: purple;
+                border: 10px groove plum;
+                transform: rotate(45deg);
+            }
+
+            to {
+                background: purple;
+                color: plum;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div>
+        Nitish
+    </div>
+</body>
+
+</html>
